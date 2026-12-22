@@ -26,7 +26,7 @@ comm==0.2.3
     # via ipywidgets
 defusedxml==0.7.1
     # via nbconvert
-docutils==0.23
+docutils==0.23.1
     # via
     #   nbsphinx
     #   sphinx
